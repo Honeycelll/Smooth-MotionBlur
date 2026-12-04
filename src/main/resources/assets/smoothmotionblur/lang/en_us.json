@@ -1,0 +1,12 @@
+{
+  "key.smoothmotionblur.open_settings": "Open Motion Blur Settings",
+  "key.category.smoothmotionblur.main": "Smooth Motion Blur",
+  "screen.smoothmotionblur.title": "Smooth Motion Blur",
+  "gui.smoothmotionblur.motion_blur": "Motion Blur",
+  "gui.smoothmotionblur.hud_blur": "Background UI Blur",
+  "gui.smoothmotionblur.strength": "Strength: %s%%",
+  "gui.smoothmotionblur.recording": "Recording Mode (60 FPS preset)",
+  "gui.smoothmotionblur.footer": "Changes are saved automatically",
+  "gui.smoothmotionblur.on": "ON",
+  "gui.smoothmotionblur.off": "OFF"
+}

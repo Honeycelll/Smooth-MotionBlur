@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "smoothmotionblur",
+  "version": "${version}",
+  "name": "Smooth Motion Blur",
+  "description": "Ultra-lightweight client-side motion blur (frame blending) with blurred GUI backgrounds. Press M for settings, or use /motionblur.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.smoothmotionblur.SmoothMotionBlurClient"]
+  },
+  "mixins": ["smoothmotionblur.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
